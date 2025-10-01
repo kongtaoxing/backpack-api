@@ -1,0 +1,31 @@
+{
+  "name": "backpack-api",
+  "version": "0.0.1",
+  "description": "A simple way to connect backpack.exchange api.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kongtaoxing/backpack-api.git"
+  },
+  "keywords": [
+    "backpack",
+    "exchange",
+    "cryptocurrency"
+  ],
+  "author": "kongtaoxing",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/kongtaoxing/backpack-api/issues"
+  },
+  "homepage": "https://github.com/kongtaoxing/backpack-api#readme",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "mocha": "^11.7.3"
+  }
+}
